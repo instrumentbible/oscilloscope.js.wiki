@@ -16,8 +16,8 @@ var myScope = new Oscilloscope(options);
 
 
 ## attributes
-| attribute |type |options |description |
-| :- | :-: | :-: | :-: | :-: |
+| attribute | type | options | description |
+| :- | :-: | :-: | :-: |
 | **`type`** |  `string`|`oscilloscope`, `spectrogram`, `3D`, `bars`|visual type | 
 | **`color`** |  `color`|`woodwind`,`brass`,`fret`,`strings`|color | 
 | **`background`** |  `color`|`hex` or `string`|background color | 
