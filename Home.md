@@ -19,8 +19,8 @@ var myOscilloscope = new Oscilloscope(options);
 | Name | Type | Options | Default | Description |
 | :- | :-: | :-: | :-: | :-: |
 | **`type`** |  `string`|`oscilloscope`, `bars`, `spectrogram`, `XY` | `oscilloscope` | Visual type |
-| **`color`** |  `color`| `hex` or `string`| `green`  |  Foreground color |
-| **`background`** |  `color`|`hex` or `string`|`black` |  Background color |
+| **`color`** |  `color`| | `green`  |  Foreground color |
+| **`background`** |  `color`||`black` |  Background color |
 | **`framerate`** | `int`|`1` to `120` | `24` |  How often to draw to the canvas (frames per second) |
 | **`thickness`** | `float`| `0.01` to `10` | `10` |  Thickness of `oscilloscope` line or `bar` width  |
 | **`fade`** | `float`| `0` to `1` | `1` |  Adds a 'delay' to the animation  |
