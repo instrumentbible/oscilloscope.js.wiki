@@ -5,12 +5,11 @@
 
 
 ```js
-
 var options = {
 	type: "oscilloscope",
 	color: "green",
 	background: "black",
-	framerate: 60,
+	framerate: 60
 }
 var myOscilloscope = new Oscilloscope(options);
 ```
