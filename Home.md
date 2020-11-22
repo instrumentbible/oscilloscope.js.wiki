@@ -24,6 +24,7 @@ var myOscilloscope = new Oscilloscope(options);
 | **`background`** |  `color`|`hex` or `string`|`black` |  Background color |
 | **`framerate`** | `int`|`1` to `120` | `24` |  How often to draw to the canvas (frames per second) |
 | **`thickness`** | `float`| `0.01` to `10` | `10` |  Thickness of `oscilloscope` line or `bar` width  |
+| **`fade`** | `float`| `0` to `1` | `1` |  Adds a 'delay' to the animation  |
 | **`window`** | `float`|  `1` to `10`| `2`|  Allows you to zoom in on an `oscilloscope` |
 | **`direction`** | `string`| `forward` or `backward`| `forward` |  Changes the direction for `spectrogram`  |
 | **`smoothing`** | `float`| `0` to `1`| `0.8` |  Changes the [smoothingTimeConstant](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode/smoothingTimeConstant)  |
